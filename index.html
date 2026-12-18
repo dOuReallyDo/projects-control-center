@@ -544,6 +544,11 @@
 
     </div>
 
+    <!-- TUTTE LE APP DEL DOMINIO (auto da apps.json) -->
+    <div class="section-title">🔗 Tutte le app · dominio mailittlexp.org <span class="badge badge-v2">auto</span></div>
+    <p class="section-hint">Inventario generato automaticamente (Cloudflare Pages + Worker nei repo + tunnel hook) · ultimo sync <span id="apps-updated">…</span></p>
+    <div class="grid" id="apps-auto"></div>
+
     <footer>
       <span>Control Center · mailittlexp.org</span>
       <a href="https://github.com/dOuReallyDo" target="_blank" rel="noopener">GitHub</a>
@@ -551,6 +556,41 @@
   </div>
 
   <script>
+    // Sezione auto: tutte le app con dominio mailittlexp.org (apps.json da pcc_sync.py)
+    (async () => {
+      try {
+        const j = await (await fetch('apps.json', { cache: 'no-store' })).json();
+        const upd = document.getElementById('apps-updated');
+        if (upd) upd.textContent = j.generated || 'n/d';
+        const have = new Set([...document.querySelectorAll('.card[data-health]')]
+          .map(c => (c.dataset.health || '').replace('https://', '')));
+        const grid = document.getElementById('apps-auto');
+        const esc = s => (s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+        let added = 0;
+        (j.apps || []).forEach(a => {
+          if (have.has(a.host)) return;
+          have.add(a.host); added++;
+          const d = document.createElement('div');
+          d.className = 'card';
+          d.dataset.health = 'https://' + a.host;
+          d.innerHTML = `<div class="card-header"><h2>${esc(a.name)}</h2>` +
+            `<span><span class="badge badge-v2">${esc(a.kind)}</span><span class="health health-loading"></span></span></div>` +
+            `<p class="desc">${esc(a.desc)}</p>` +
+            `<ul class="links"><li><a href="https://${esc(a.host)}" target="_blank" rel="noopener">${esc(a.host)}</a></li></ul>`;
+          grid.appendChild(d);
+        });
+        // health check per le card aggiunte dinamicamente
+        [...grid.children].forEach((d, i) => {
+          const dot = d.querySelector('.health');
+          setTimeout(() => {
+            fetch(d.dataset.health, { mode: 'no-cors', signal: AbortSignal.timeout(5000) })
+              .then(() => dot && (dot.className = 'health health-ok'))
+              .catch(() => dot && (dot.className = 'health health-err'));
+          }, i * 200);
+        });
+      } catch (e) { /* apps.json assente: resta l'elenco curato */ }
+    })();
+
     // Search filter
     function filterProjects() {
       const q = document.getElementById('search').value.toLowerCase();
