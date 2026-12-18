@@ -1,0 +1,204 @@
+{
+ "generated": "2026-12-18 01:16",
+ "count": 33,
+ "apps": [
+  {
+   "host": "bollette.mailittlexp.org",
+   "name": "Bollette Luce & Gas",
+   "desc": "Carica bolletta e scopri il risparmio (Cloudflare).",
+   "kind": "worker"
+  },
+  {
+   "host": "cbmkt.mailittlexp.org",
+   "name": "CBMKT",
+   "desc": "Dashboard commerciale e KPI marketing.",
+   "kind": "pages"
+  },
+  {
+   "host": "configuratore.mailittlexp.org",
+   "name": "Configuratore Offerte W3",
+   "desc": "Configuratore di vendita WINDTRE + matrice offerte.",
+   "kind": "pages"
+  },
+  {
+   "host": "coverage.mailittlexp.org",
+   "name": "Network Coverage",
+   "desc": "Mappa di copertura di rete territoriale.",
+   "kind": "pages"
+  },
+  {
+   "host": "dealer.mailittlexp.org",
+   "name": "Dealer Support",
+   "desc": "Configuratore offerte multi-operatore (Cloudflare).",
+   "kind": "worker"
+  },
+  {
+   "host": "fatture.mailittlexp.org",
+   "name": "Fatture Dashboard",
+   "desc": "Dashboard gestione fatture (Cloudflare + R2).",
+   "kind": "worker"
+  },
+  {
+   "host": "ffood.mailittlexp.org",
+   "name": "FFood",
+   "desc": "App food ordering (tunnel).",
+   "kind": "tunnel"
+  },
+  {
+   "host": "legal.mailittlexp.org",
+   "name": "Legal",
+   "desc": "Documenti legali.",
+   "kind": "pages"
+  },
+  {
+   "host": "leowander.mailittlexp.org",
+   "name": "Leowander",
+   "desc": "App auto-controllata su mailittlexp.org (nessuna descrizione curata).",
+   "kind": "worker"
+  },
+  {
+   "host": "mc.mailittlexp.org",
+   "name": "MC",
+   "desc": "App MC (LAN).",
+   "kind": "tunnel"
+  },
+  {
+   "host": "minute.mailittlexp.org",
+   "name": "MyMinutes Live",
+   "desc": "App MyMinutes live (tunnel, Flask :8766): triage inbox, minute, OWA.",
+   "kind": "tunnel"
+  },
+  {
+   "host": "mnp.mailittlexp.org",
+   "name": "MNP Flussi",
+   "desc": "Report web MNP Matrix e flussi portabilita' (Pages).",
+   "kind": "pages"
+  },
+  {
+   "host": "myminutes.mailittlexp.org",
+   "name": "MyMinutes Web",
+   "desc": "Sito web MyMinutes (Pages).",
+   "kind": "pages"
+  },
+  {
+   "host": "obsidian.mailittlexp.org",
+   "name": "Obsidian",
+   "desc": "Vault Obsidian via web (tunnel).",
+   "kind": "tunnel"
+  },
+  {
+   "host": "pcc.mailittlexp.org",
+   "name": "Control Center",
+   "desc": "Questa pagina — hub dei progetti.",
+   "kind": "pages"
+  },
+  {
+   "host": "pdf.mailittlexp.org",
+   "name": "Pdf",
+   "desc": "App auto-controllata su mailittlexp.org (nessuna descrizione curata).",
+   "kind": "worker"
+  },
+  {
+   "host": "pdfapi.mailittlexp.org",
+   "name": "Pdfapi",
+   "desc": "App auto-controllata su mailittlexp.org (nessuna descrizione curata).",
+   "kind": "worker"
+  },
+  {
+   "host": "pdv-runner.mailittlexp.org",
+   "name": "PDV Runner",
+   "desc": "Pipeline PDV runner (dashboard).",
+   "kind": "tunnel"
+  },
+  {
+   "host": "pdv.mailittlexp.org",
+   "name": "PDV Footprint",
+   "desc": "Mappa PDV e footprint di copertura rete.",
+   "kind": "pages"
+  },
+  {
+   "host": "peers.mailittlexp.org",
+   "name": "Hermes Peers",
+   "desc": "API peer Hermes (tunnel).",
+   "kind": "tunnel"
+  },
+  {
+   "host": "router.mailittlexp.org",
+   "name": "RouterDash",
+   "desc": "Dashboard MNP router e pipeline.",
+   "kind": "tunnel"
+  },
+  {
+   "host": "run.mailittlexp.org",
+   "name": "Run",
+   "desc": "App Run (Pages).",
+   "kind": "pages"
+  },
+  {
+   "host": "smartphone.mailittlexp.org",
+   "name": "Smartphone Web",
+   "desc": "Listini smartphone e matrice offerte.",
+   "kind": "pages"
+  },
+  {
+   "host": "snake.mailittlexp.org",
+   "name": "Neon Snake",
+   "desc": "Gioco Snake in HTML5 con stile neon.",
+   "kind": "pages"
+  },
+  {
+   "host": "splitease.mailittlexp.org",
+   "name": "SplitEase",
+   "desc": "Dividi le spese con gruppi condivisibili, scontrini e settlement ottimizzato.",
+   "kind": "tunnel"
+  },
+  {
+   "host": "spunti.mailittlexp.org",
+   "name": "Spunti",
+   "desc": "Compendio dei link inviati agli agenti (Dou/Neo/Claude): analisi, classificazione e note KB. Login Google (solo mail autorizzate).",
+   "kind": "worker"
+  },
+  {
+   "host": "t8agent.mailittlexp.org",
+   "name": "T8 Agent",
+   "desc": "Dashboard agente Superman/T8.",
+   "kind": "pages"
+  },
+  {
+   "host": "term.mailittlexp.org",
+   "name": "Term",
+   "desc": "Terminale web (tunnel).",
+   "kind": "tunnel"
+  },
+  {
+   "host": "ti.mailittlexp.org",
+   "name": "TI Automation 2.0",
+   "desc": "Telefono Incluso Suite: simulazione economics, fasce IT, golden-file.",
+   "kind": "tunnel"
+  },
+  {
+   "host": "vault.mailittlexp.org",
+   "name": "Vault",
+   "desc": "App Vault (tunnel).",
+   "kind": "tunnel"
+  },
+  {
+   "host": "vtop.mailittlexp.org",
+   "name": "VTOP / HVC",
+   "desc": "Top value customers e segmentazione.",
+   "kind": "pages"
+  },
+  {
+   "host": "wanderer.mailittlexp.org",
+   "name": "Wanderer",
+   "desc": "Ricerca itinerari Go (tunnel).",
+   "kind": "tunnel"
+  },
+  {
+   "host": "winback.mailittlexp.org",
+   "name": "Winback Web",
+   "desc": "Console win-back WINDTRE.",
+   "kind": "pages"
+  }
+ ]
+}
