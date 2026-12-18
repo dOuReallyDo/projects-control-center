@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18 01:16",
- "count": 33,
+ "generated": "2026-12-18 01:19",
+ "count": 34,
  "apps": [
   {
    "host": "bollette.mailittlexp.org",
@@ -45,6 +45,12 @@
    "kind": "tunnel"
   },
   {
+   "host": "kanban.mailittlexp.org",
+   "name": "Kanban",
+   "desc": "Board Kanban agenti (tunnel).",
+   "kind": "curato"
+  },
+  {
    "host": "legal.mailittlexp.org",
    "name": "Legal",
    "desc": "Documenti legali.",
@@ -53,7 +59,7 @@
   {
    "host": "leowander.mailittlexp.org",
    "name": "Leowander",
-   "desc": "App auto-controllata su mailittlexp.org (nessuna descrizione curata).",
+   "desc": "Destinazioni e itinerari di viaggio (Leowander).",
    "kind": "worker"
   },
   {
