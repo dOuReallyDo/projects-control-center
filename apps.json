@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18 01:19",
- "count": 34,
+ "generated": "2026-12-20 06:50",
+ "count": 27,
  "apps": [
   {
    "host": "bollette.mailittlexp.org",
@@ -12,19 +12,19 @@
    "host": "cbmkt.mailittlexp.org",
    "name": "CBMKT",
    "desc": "Dashboard commerciale e KPI marketing.",
-   "kind": "pages"
+   "kind": "curato"
   },
   {
    "host": "configuratore.mailittlexp.org",
    "name": "Configuratore Offerte W3",
    "desc": "Configuratore di vendita WINDTRE + matrice offerte.",
-   "kind": "pages"
+   "kind": "curato"
   },
   {
    "host": "coverage.mailittlexp.org",
    "name": "Network Coverage",
    "desc": "Mappa di copertura di rete territoriale.",
-   "kind": "pages"
+   "kind": "curato"
   },
   {
    "host": "dealer.mailittlexp.org",
@@ -51,12 +51,6 @@
    "kind": "curato"
   },
   {
-   "host": "legal.mailittlexp.org",
-   "name": "Legal",
-   "desc": "Documenti legali.",
-   "kind": "pages"
-  },
-  {
    "host": "leowander.mailittlexp.org",
    "name": "Leowander",
    "desc": "Destinazioni e itinerari di viaggio (Leowander).",
@@ -75,18 +69,6 @@
    "kind": "tunnel"
   },
   {
-   "host": "mnp.mailittlexp.org",
-   "name": "MNP Flussi",
-   "desc": "Report web MNP Matrix e flussi portabilita' (Pages).",
-   "kind": "pages"
-  },
-  {
-   "host": "myminutes.mailittlexp.org",
-   "name": "MyMinutes Web",
-   "desc": "Sito web MyMinutes (Pages).",
-   "kind": "pages"
-  },
-  {
    "host": "obsidian.mailittlexp.org",
    "name": "Obsidian",
    "desc": "Vault Obsidian via web (tunnel).",
@@ -96,7 +78,7 @@
    "host": "pcc.mailittlexp.org",
    "name": "Control Center",
    "desc": "Questa pagina — hub dei progetti.",
-   "kind": "pages"
+   "kind": "curato"
   },
   {
    "host": "pdf.mailittlexp.org",
@@ -120,7 +102,7 @@
    "host": "pdv.mailittlexp.org",
    "name": "PDV Footprint",
    "desc": "Mappa PDV e footprint di copertura rete.",
-   "kind": "pages"
+   "kind": "curato"
   },
   {
    "host": "peers.mailittlexp.org",
@@ -135,22 +117,10 @@
    "kind": "tunnel"
   },
   {
-   "host": "run.mailittlexp.org",
-   "name": "Run",
-   "desc": "App Run (Pages).",
-   "kind": "pages"
-  },
-  {
-   "host": "smartphone.mailittlexp.org",
-   "name": "Smartphone Web",
-   "desc": "Listini smartphone e matrice offerte.",
-   "kind": "pages"
-  },
-  {
    "host": "snake.mailittlexp.org",
    "name": "Neon Snake",
    "desc": "Gioco Snake in HTML5 con stile neon.",
-   "kind": "pages"
+   "kind": "curato"
   },
   {
    "host": "splitease.mailittlexp.org",
@@ -163,12 +133,6 @@
    "name": "Spunti",
    "desc": "Compendio dei link inviati agli agenti (Dou/Neo/Claude): analisi, classificazione e note KB. Login Google (solo mail autorizzate).",
    "kind": "worker"
-  },
-  {
-   "host": "t8agent.mailittlexp.org",
-   "name": "T8 Agent",
-   "desc": "Dashboard agente Superman/T8.",
-   "kind": "pages"
   },
   {
    "host": "term.mailittlexp.org",
@@ -192,19 +156,13 @@
    "host": "vtop.mailittlexp.org",
    "name": "VTOP / HVC",
    "desc": "Top value customers e segmentazione.",
-   "kind": "pages"
+   "kind": "curato"
   },
   {
    "host": "wanderer.mailittlexp.org",
    "name": "Wanderer",
    "desc": "Ricerca itinerari Go (tunnel).",
    "kind": "tunnel"
-  },
-  {
-   "host": "winback.mailittlexp.org",
-   "name": "Winback Web",
-   "desc": "Console win-back WINDTRE.",
-   "kind": "pages"
   }
  ]
 }
