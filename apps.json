@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21 06:50",
- "count": 27,
+ "generated": "2026-12-21 21:26",
+ "count": 28,
  "apps": [
   {
    "host": "bollette.mailittlexp.org",
@@ -121,6 +121,12 @@
    "name": "Neon Snake",
    "desc": "Gioco Snake in HTML5 con stile neon.",
    "kind": "curato"
+  },
+  {
+   "host": "soglie.mailittlexp.org",
+   "name": "Soglie",
+   "desc": "App auto-controllata su mailittlexp.org (nessuna descrizione curata).",
+   "kind": "tunnel"
   },
   {
    "host": "splitease.mailittlexp.org",
