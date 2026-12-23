@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23 14:31",
- "count": 33,
+ "generated": "2026-12-23 15:36",
+ "count": 34,
  "apps": [
   {
    "host": "bollette.mailittlexp.org",
@@ -90,6 +90,12 @@
    "host": "minute.mailittlexp.org",
    "name": "MyMinutes Live",
    "desc": "App MyMinutes live (tunnel, Flask :8766): triage inbox, minute, OWA.",
+   "kind": "tunnel"
+  },
+  {
+   "host": "netdash.mailittlexp.org",
+   "name": "Netdash",
+   "desc": "App auto-controllata su mailittlexp.org (nessuna descrizione curata).",
    "kind": "tunnel"
   },
   {
