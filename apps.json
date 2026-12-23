@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23 06:50",
- "count": 27,
+ "generated": "2026-12-23 14:31",
+ "count": 33,
  "apps": [
   {
    "host": "bollette.mailittlexp.org",
@@ -33,6 +33,18 @@
    "kind": "worker"
   },
   {
+   "host": "docscan.mailittlexp.org",
+   "name": "DocScan Hub",
+   "desc": "Scanner documenti da iPhone: OCR, archivio PDF ricercabile (tunnel :8810).",
+   "kind": "tunnel"
+  },
+  {
+   "host": "fatture.mailittlexp.org",
+   "name": "Fatture Dashboard",
+   "desc": "Dashboard gestione fatture (Cloudflare + R2).",
+   "kind": "worker"
+  },
+  {
    "host": "ffood.mailittlexp.org",
    "name": "FFood",
    "desc": "App food ordering (tunnel).",
@@ -51,9 +63,27 @@
    "kind": "worker"
   },
   {
+   "host": "llm.mailittlexp.org",
+   "name": "LLM",
+   "desc": "Endpoint LLM locale (tunnel :11444).",
+   "kind": "tunnel"
+  },
+  {
    "host": "mc.mailittlexp.org",
    "name": "MC",
    "desc": "App MC (LAN).",
+   "kind": "tunnel"
+  },
+  {
+   "host": "media.mailittlexp.org",
+   "name": "Media Player",
+   "desc": "Libreria film (tunnel :8096).",
+   "kind": "tunnel"
+  },
+  {
+   "host": "mediatv.mailittlexp.org",
+   "name": "Media TV",
+   "desc": "Libreria film, profilo TV (tunnel :8096).",
    "kind": "tunnel"
   },
   {
@@ -118,8 +148,14 @@
   },
   {
    "host": "soglie.mailittlexp.org",
-   "name": "Soglie",
-   "desc": "App auto-controllata su mailittlexp.org (nessuna descrizione curata).",
+   "name": "Soglie AI",
+   "desc": "App Soglie (tunnel :11470).",
+   "kind": "tunnel"
+  },
+  {
+   "host": "sonora.mailittlexp.org",
+   "name": "Sonora",
+   "desc": "Player musicale Sonora (tunnel :3610, app Mac).",
    "kind": "tunnel"
   },
   {
