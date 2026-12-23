@@ -22,6 +22,7 @@ import time
 HOME = os.path.expanduser("~")
 PCC_DIR = os.path.join(HOME, "Progetti", "PCC")
 HOOK_CONF = os.path.join(HOME, ".pcc-monitor", "hook_config.json")
+CF_CONF = os.path.join(HOME, ".cloudflared", "config.yml")
 DOMAIN_SUFFIX = ".mailittlexp.org"
 
 # Descrizioni curate (host -> (Nome, Descrizione))
@@ -58,6 +59,12 @@ CURATE = {
     "kanban.mailittlexp.org": ("Kanban", "Board Kanban agenti (tunnel)."),
     "bollette.mailittlexp.org": ("Bollette Luce & Gas", "Carica bolletta e scopri il risparmio (Cloudflare)."),
     "dealer.mailittlexp.org": ("Dealer Support", "Configuratore offerte multi-operatore (Cloudflare)."),
+    "sonora.mailittlexp.org": ("Sonora", "Player musicale Sonora (tunnel :3610, app Mac)."),
+    "docscan.mailittlexp.org": ("DocScan Hub", "Scanner documenti da iPhone: OCR, archivio PDF ricercabile (tunnel :8810)."),
+    "llm.mailittlexp.org": ("LLM", "Endpoint LLM locale (tunnel :11444)."),
+    "media.mailittlexp.org": ("Media Player", "Libreria film (tunnel :8096)."),
+    "mediatv.mailittlexp.org": ("Media TV", "Libreria film, profilo TV (tunnel :8096)."),
+    "soglie.mailittlexp.org": ("Soglie AI", "App Soglie (tunnel :11470)."),
 }
 
 def run(cmd, timeout=240):
@@ -101,12 +108,25 @@ def parse_workers():
     return hosts
 
 def parse_hook():
+    hosts = {}
     try:
         with open(HOOK_CONF, encoding="utf-8") as f:
             routes = json.load(f).get("routes", {})
+        hosts.update({h: "tunnel" for h in routes})
     except Exception:
-        routes = {}
-    return {h: "tunnel" for h in routes}
+        pass
+    # Hostname del tunnel cloudflared gestiti fuori dal hook PCC (es. sonora, docscan, media):
+    # vanno nel PCC anche se non passano da :8799.
+    try:
+        with open(CF_CONF, encoding="utf-8") as f:
+            hosts.update({h: "tunnel" for h in re.findall(r"hostname:\s*([a-z0-9-]+\.mailittlexp\.org)", f.read())})
+    except Exception:
+        pass
+    hosts.update(EXTRA_STATIC)
+    return hosts
+
+# App certate ma non scopribili dalle fonti sopra (Worker senza wrangler nei workspace).
+EXTRA_STATIC = {"fatture.mailittlexp.org": "worker"}
 
 def parse_curate_html():
     txt = open(os.path.join(PCC_DIR, "index.html"), encoding="utf-8", errors="replace").read()
