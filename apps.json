@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24 06:50",
- "count": 34,
+ "generated": "2026-12-25 06:50",
+ "count": 35,
  "apps": [
   {
    "host": "bollette.mailittlexp.org",
@@ -138,6 +138,12 @@
    "host": "peers.mailittlexp.org",
    "name": "Hermes Peers",
    "desc": "API peer Hermes (tunnel).",
+   "kind": "tunnel"
+  },
+  {
+   "host": "ricette.mailittlexp.org",
+   "name": "Ricette",
+   "desc": "App auto-controllata su mailittlexp.org (nessuna descrizione curata).",
    "kind": "tunnel"
   },
   {
