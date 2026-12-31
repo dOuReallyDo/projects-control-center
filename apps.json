@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30 06:50",
- "count": 35,
+ "generated": "2026-12-31 06:50",
+ "count": 36,
  "apps": [
   {
    "host": "bollette.mailittlexp.org",
@@ -31,6 +31,12 @@
    "name": "Dealer Support",
    "desc": "Configuratore offerte multi-operatore (Cloudflare).",
    "kind": "worker"
+  },
+  {
+   "host": "digest.mailittlexp.org",
+   "name": "Digest",
+   "desc": "App auto-controllata su mailittlexp.org (nessuna descrizione curata).",
+   "kind": "tunnel"
   },
   {
    "host": "docscan.mailittlexp.org",
